@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gangour Sweets – Barbil, Odisha</title>
+  <meta name="description" content="Gangour Sweets – Taste the Sweet Tradition of Barbil. Fresh handcrafted Indian sweets in Barbil, Odisha. Home delivery available. Call 094378 02175." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== FLOATING PARTICLES ===== -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-symbol">ॐ</span>
+        <span class="logo-text">Gangour <em>Sweets</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#sweets">Sweets</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:09437802175" class="nav-cta">Order Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
+      <!-- Decorative sweet emojis floating in BG -->
+      <div class="hero-floats">
+        <span style="--d:0s;--x:10%;--y:20%">🍮</span>
+        <span style="--d:1.2s;--x:80%;--y:15%">🧁</span>
+        <span style="--d:2.4s;--x:25%;--y:70%">🫘</span>
+        <span style="--d:0.6s;--x:70%;--y:75%">🌸</span>
+        <span style="--d:1.8s;--x:50%;--y:10%">✨</span>
+        <span style="--d:3s;--x:90%;--y:50%">🍯</span>
+        <span style="--d:2s;--x:5%;--y:55%">🌺</span>
+        <span style="--d:0.4s;--x:60%;--y:85%">💫</span>
+      </div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content reveal">
+        <div class="hero-badge">🪔 Barbil's Most Loved Sweet Shop</div>
+        <h1 class="hero-title">
+          <span class="title-line-1">Gangour</span>
+          <span class="title-line-2">Sweets</span>
+        </h1>
+        <p class="hero-tagline">Taste the Sweet Tradition of Barbil</p>
+        <p class="hero-sub">Handcrafted with love since years — fresh Indian sweets made daily with the finest ingredients, bringing joy to every celebration.</p>
+        <div class="hero-actions">
+          <a href="#sweets" class="btn btn-primary">
+            <span>View Sweets</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank" class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Get Directions</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">4.1★</span>
+            <span class="stat-label">Google Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">110+</span>
+            <span class="stat-label">Happy Reviews</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">Daily</span>
+            <span class="stat-label">Fresh Sweets</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media reveal-right">
+        <div class="video-card">
+          <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-label="Gangour Sweets handcrafted sweets video">
+            <source src="assets/Indian_Sweets_Video_Generation.mp4" type="video/mp4" />
+          </video>
+          <div class="video-glass" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-fog" aria-hidden="true"></div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🍮 Gulab Jamun</span><span>•</span>
+      <span>🫐 Rasgulla</span><span>•</span>
+      <span>💎 Kaju Katli</span><span>•</span>
+      <span>🌼 Laddu</span><span>•</span>
+      <span>🍬 Barfi</span><span>•</span>
+      <span>🧡 Peda</span><span>•</span>
+      <span>🍮 Jalebi</span><span>•</span>
+      <span>🪔 Halwa</span><span>•</span>
+      <span>🍮 Gulab Jamun</span><span>•</span>
+      <span>🫐 Rasgulla</span><span>•</span>
+      <span>💎 Kaju Katli</span><span>•</span>
+      <span>🌼 Laddu</span><span>•</span>
+      <span>🍬 Barfi</span><span>•</span>
+      <span>🧡 Peda</span><span>•</span>
+      <span>🍮 Jalebi</span><span>•</span>
+      <span>🪔 Halwa</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <div class="about-img-main">
+              <img src="assets/storefront.jpg" alt="Gangour Sweets storefront" loading="lazy" />
+            </div>
+            <div class="about-img-accent">
+              <img src="assets/rasgulla.jpg" alt="Rasgulla" loading="lazy" />
+            </div>
+            <div class="about-badge-float">
+              <span class="badge-icon">🏆</span>
+              <span>Barbil's Favourite</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-tag">Our Story</div>
+          <h2 class="section-title">Where Tradition Meets<br /><em>Pure Sweetness</em></h2>
+          <p>Nestled in the heart of Barbil, Gangour Sweets has been crafting authentic Indian sweets that carry the soul of Odisha's rich culinary heritage. Every piece we make is a tribute to time-honored recipes passed down through generations.</p>
+          <p>From the first light of morning, our kitchen comes alive with the fragrance of cardamom, saffron, and pure ghee — ingredients we refuse to compromise on. Because we believe great sweets deserve great ingredients.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">🌿</div>
+              <div>
+                <strong>Fresh Daily</strong>
+                <span>Made every morning</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">📜</div>
+              <div>
+                <strong>Traditional Recipes</strong>
+                <span>Authentic flavors</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">✨</div>
+              <div>
+                <strong>Pure Ingredients</strong>
+                <span>No artificial additives</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED SWEETS ===== -->
+  <section class="sweets section" id="sweets">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Our Specialities</div>
+        <h2 class="section-title">Featured <em>Sweets</em></h2>
+        <p class="section-desc">A curated selection of our most-loved sweets, crafted fresh every day with premium ingredients and pure ghee.</p>
+      </div>
+      <div class="sweets-grid">
+
+        <div class="sweet-card reveal" style="--delay:0.1s">
+          <div class="sweet-img-wrap">
+            <img src="assets/gulab-jamun.jpg" alt="Gulab Jamun" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Warm, syrup-soaked comfort</span>
+            </div>
+            <div class="sweet-badge">🔥 Bestseller</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Gulab Jamun</h3>
+            <p>Soft khoya balls soaked in rose-flavored sugar syrup. The ultimate Indian comfort sweet.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Milk-based</span>
+              <span class="sweet-tag">Festive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.2s">
+          <div class="sweet-img-wrap">
+            <img src="assets/rasgulla.jpg" alt="Rasgulla" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Light, spongy & absolutely divine</span>
+            </div>
+            <div class="sweet-badge pride">🏅 Odisha's Pride</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Rasgulla</h3>
+            <p>Odisha's iconic soft chenna balls swimming in light sugar syrup — a GI-tagged delicacy.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Chenna-based</span>
+              <span class="sweet-tag">Light</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.3s">
+          <div class="sweet-img-wrap">
+            <img src="assets/kaju-katli.jpg" alt="Kaju Katli" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Silver-leaf cashew fudge</span>
+            </div>
+            <div class="sweet-badge premium">💎 Premium</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Kaju Katli</h3>
+            <p>Silky smooth cashew fudge with a delicate silver sheen — the crown jewel of Indian mithai.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Cashew-based</span>
+              <span class="sweet-tag">Gifting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.4s">
+          <div class="sweet-img-wrap">
+            <img src="assets/motichoor-laddu.png" alt="Motichoor Laddu" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Tiny pearls, big festive joy</span>
+            </div>
+            <div class="sweet-badge">🪔 Festive Fav</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Motichoor Laddu</h3>
+            <p>Golden, melt-in-the-mouth laddus made from fine boondi and ghee.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Motichoor</span>
+              <span class="sweet-tag">Puja</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.5s">
+          <div class="sweet-img-wrap">
+            <img src="assets/rasmalai.jpg" alt="Rasmalai" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Saffron milk indulgence</span>
+            </div>
+            <div class="sweet-badge">✨ Creamy</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Rasmalai</h3>
+            <p>Soft chenna discs soaked in rich saffron-flavored milk, topped with pistachio.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Milk-based</span>
+              <span class="sweet-tag">Saffron</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.6s">
+          <div class="sweet-img-wrap">
+            <img src="assets/sandesh.jpg" alt="Sandesh" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Delicate chenna sweet</span>
+            </div>
+            <div class="sweet-badge pride">🌼 Classic</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Sandesh</h3>
+            <p>Light, melt-in-the-mouth chenna sweet with a gentle cardamom aroma.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Chenna-based</span>
+              <span class="sweet-tag">Light</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.7s">
+          <div class="sweet-img-wrap">
+            <img src="assets/peda.jpg" alt="Peda" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Soft, milky bite</span>
+            </div>
+            <div class="sweet-badge">🍬 Traditional</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Peda</h3>
+            <p>Slow-cooked khoya sweet, finished with pistachio for a rich, creamy bite.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Milk-based</span>
+              <span class="sweet-tag">Traditional</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sweet-card reveal" style="--delay:0.8s">
+          <div class="sweet-img-wrap">
+            <img src="assets/barfi.jpg" alt="Milk Barfi" loading="lazy" />
+            <div class="sweet-overlay">
+              <span>Richly flavored milk fudge</span>
+            </div>
+            <div class="sweet-badge">🌸 Rich</div>
+          </div>
+          <div class="sweet-info">
+            <h3>Milk Barfi</h3>
+            <p>Dense, creamy milk fudge squares topped with pistachio and rose petals.</p>
+            <div class="sweet-footer">
+              <span class="sweet-tag">Milk-based</span>
+              <span class="sweet-tag">Festive</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why section" id="why">
+    <div class="why-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Why We're Different</div>
+        <h2 class="section-title">The Gangour <em>Promise</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal" style="--delay:0.1s">
+          <div class="why-icon">🌅</div>
+          <h3>Freshly Prepared Daily</h3>
+          <p>Our sweets are made fresh every morning before shop opens. No day-old sweets — ever. Taste the difference freshness makes.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.2s">
+          <div class="why-icon">📜</div>
+          <h3>Traditional Recipes</h3>
+          <p>We follow time-honored recipes that preserve the authentic taste of Indian sweets — unchanged and uncompromised.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.3s">
+          <div class="why-icon">🧼</div>
+          <h3>Hygienic Preparation</h3>
+          <p>Clean kitchen, quality-checked ingredients, and hygienic packaging ensure every sweet reaches you in perfect condition.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.4s">
+          <div class="why-icon">❤️</div>
+          <h3>Trusted by Locals</h3>
+          <p>With 110+ genuine Google reviews and a loyal base of Barbil customers, we've earned the community's trust over years.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.5s">
+          <div class="why-icon">🥛</div>
+          <h3>Pure Ghee & Ingredients</h3>
+          <p>We use pure cow ghee, premium dry fruits, and fresh chenna. What goes into our sweets is as important as the craft itself.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.6s">
+          <div class="why-icon">🎁</div>
+          <h3>Perfect for Gifting</h3>
+          <p>Beautiful packaging for festivals, weddings, and celebrations. Make every occasion sweeter with Gangour's gift boxes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">How to Get Your Sweets</div>
+        <h2 class="section-title">Our <em>Services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" style="--delay:0.1s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🏍️</div>
+          </div>
+          <h3>Home Delivery</h3>
+          <p>Can't visit us? We bring the sweetness to your doorstep. Call us and enjoy fresh Gangour sweets delivered right to your home.</p>
+          <a href="tel:09437802175" class="service-btn">Call to Order</a>
+        </div>
+        <div class="service-card featured reveal" style="--delay:0.2s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🏪</div>
+          </div>
+          <h3>Shop In Store</h3>
+          <p>Visit our shop at Bhadrasahi, Barbil and experience the full range of freshly prepared sweets. We're open daily 8:30 AM – 10:00 PM.</p>
+          <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank" class="service-btn">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RATING ===== -->
+  <section class="rating section" id="rating">
+    <div class="rating-bg"></div>
+    <div class="container">
+      <div class="rating-inner reveal">
+        <div class="rating-left">
+          <div class="rating-score">4.1</div>
+          <div class="rating-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span class="half">★</span>
+          </div>
+          <div class="rating-label">Google Rating</div>
+        </div>
+        <div class="rating-divider"></div>
+        <div class="rating-right">
+          <div class="rating-count">110+</div>
+          <p>Verified customer reviews on Google</p>
+          <p class="rating-sub">"Barbil's most trusted sweet shop — customers love the fresh taste and variety."</p>
+          <a href="https://share.google/qm6fwc1PsQBZYdH8D" target="_blank" class="btn btn-primary">Read All Reviews on Google</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Visual Delight</div>
+        <h2 class="section-title">A Feast for the <em>Eyes</em></h2>
+        <p class="section-desc">The colors of Indian sweets are as vibrant as the joy they bring. Here's a glimpse into our world of sweetness.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item large">
+          <video class="gallery-video" autoplay muted loop playsinline preload="metadata" aria-label="Assorted mithai video">
+            <source src="assets/assorted-mithai.mp4" type="video/mp4" />
+          </video>
+          <div class="gallery-hover">Assorted Mithai</div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gulab-jamun.jpg" alt="Gulab Jamun" loading="lazy" />
+          <div class="gallery-hover">Gulab Jamun</div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/storefront.jpg" alt="Sweet shop" loading="lazy" />
+          <div class="gallery-hover">Fresh Daily</div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/rasgulla.jpg" alt="Rasgulla" loading="lazy" />
+          <div class="gallery-hover">Rasgulla</div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="assets/kaju-katli.jpg" alt="Kaju Katli" loading="lazy" />
+          <div class="gallery-hover">Kaju Katli</div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/motichoor-laddu.png" alt="Laddu" loading="lazy" />
+          <div class="gallery-hover">Laddu</div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/barfi.jpg" alt="Barfi" loading="lazy" />
+          <div class="gallery-hover">Barfi</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION ===== -->
+  <section class="location section" id="location">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Find Us</div>
+        <h2 class="section-title">Visit Our <em>Shop</em></h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info reveal-left">
+          <div class="info-block">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>Bhadrasahi, Barbil – 758035<br />Odisha, India</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">🕐</div>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Daily: 8:30 AM – 10:00 PM<br /><em>Open 7 days a week</em></p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:09437802175">094378 02175</a></p>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank" class="btn btn-primary dir-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+        <div class="location-map reveal-right">
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3669.8!2d85.3900!3d22.1050!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDA2JzE4LjAiTiA4NcKwMjMnMjQuMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Gangour Sweets Location"
+            ></iframe>
+            <div class="map-overlay-btn">
+              <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank">
+                📍 View Full Map
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="contact-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Get in Touch</div>
+        <h2 class="section-title">Contact <em>Us</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal" style="--delay:0.1s">
+          <div class="contact-icon">📞</div>
+          <h3>Call Us</h3>
+          <p>Place your order or enquire about our sweets. We're happy to help!</p>
+          <a href="tel:09437802175" class="contact-action">094378 02175</a>
+        </div>
+        <div class="contact-card reveal" style="--delay:0.2s">
+          <div class="contact-icon">🕐</div>
+          <h3>Opening Hours</h3>
+          <p>We're open daily to serve you the freshest sweets.</p>
+          <div class="hours-display">
+            <span>8:30 AM</span>
+            <span class="hours-dash">—</span>
+            <span>10:00 PM</span>
+          </div>
+          <em>7 days a week</em>
+        </div>
+        <div class="contact-card reveal" style="--delay:0.3s">
+          <div class="contact-icon">⭐</div>
+          <h3>Review Us</h3>
+          <p>Loved our sweets? Your review means the world to us and helps others discover us!</p>
+          <a href="https://share.google/qm6fwc1PsQBZYdH8D" target="_blank" class="contact-action google-btn">Write a Google Review</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-symbol">ॐ</span>
+              <span>Gangour <em>Sweets</em></span>
+            </div>
+            <p>Crafting authentic Indian sweets with love and tradition since years. Your happiness is our sweetest reward.</p>
+            <div class="footer-rating">
+              <span>⭐ 4.1 Rating</span>
+              <span>•</span>
+              <span>110+ Reviews</span>
+            </div>
+          </div>
+          <div class="footer-info">
+            <h4>Visit Us</h4>
+            <p>📍 Bhadrasahi, Barbil – 758035<br />Odisha, India</p>
+            <p>📞 <a href="tel:09437802175">094378 02175</a></p>
+            <p>🕐 Daily 8:30 AM – 10:00 PM</p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#sweets">Featured Sweets</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="https://share.google/qm6fwc1PsQBZYdH8D" target="_blank">Google Reviews</a></li>
+            </ul>
+          </div>
+          <div class="footer-cta-col">
+            <h4>Order Sweets</h4>
+            <p>Call us or visit our shop for the freshest Indian sweets in Barbil.</p>
+            <a href="tel:09437802175" class="btn btn-primary footer-cta-btn">📞 Call Now</a>
+            <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank" class="btn btn-outline footer-cta-btn">📍 Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Gangour Sweets, Barbil, Odisha. All rights reserved.</p>
+        <p>Made with 🧡 in Odisha, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA Mobile -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="tel:09437802175" class="sticky-btn call">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      Call to Order
+    </a>
+    <a href="https://maps.app.goo.gl/toYGsj2shLDC9cvm7" target="_blank" class="sticky-btn map">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+      Directions
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
